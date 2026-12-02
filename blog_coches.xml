@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="blog.xsl"?>
+<blog>
+  <titulo>Garaje Youngtimer</titulo>
+  <subtitulo>Coches de los 80 y 90 que ya son clásicos: cómo se conducen hoy y qué hay que saber antes de comprar uno.</subtitulo>
+  <autor>Diego Almeida</autor>
+  <sobre>Conduzco coches con carburador, cambio manual y sin ayudas electrónicas. Aquí cuento lo que aprendo con cada uno.</sobre>
+
+  <!-- imagen de fondo: guarda tu foto en la carpeta img con este nombre -->
+  <fondo>img/fondo.jpg</fondo>
+
+  <entradas>
+    <entrada id="1">
+      <fecha>2026-11-30</fecha>
+      <categoria>Prueba</categoria>
+      <titulo>Mazda MX-5 NA: el biplaza que enseña a conducir</titulo>
+      <resumen>Poca potencia, poco peso y una dirección que lo cuenta todo. Es el clásico asequible más recomendable para empezar.</resumen>
+      <contenido>
+        <p>Con apenas 940 kg, el primer MX-5 no necesita velocidad para divertir. Las curvas se disfrutan a ritmo de calle, con el cambio corto y la capota abierta.</p>
+        <p>Al comprar uno, revisa los bajos y los pasos de rueda: la corrosión es su gran enemigo. Si la mecánica está sana, es fiable y los repuestos siguen siendo baratos.</p>
+      </contenido>
+      <ficha>
+        <anio>1989</anio>
+        <motor>1.6 litros, 4 cilindros</motor>
+        <potencia>115</potencia>
+        <aceleracion>9,0</aceleracion>
+        <peso>940</peso>
+        <traccion>Trasera</traccion>
+      </ficha>
+      <etiquetas>
+        <etiqueta>Mazda</etiqueta>
+        <etiqueta>Descapotable</etiqueta>
+        <etiqueta>Japonés</etiqueta>
+      </etiquetas>
+    </entrada>
+
+    <entrada id="2">
+      <fecha>2026-11-14</fecha>
+      <categoria>Historia</categoria>
+      <titulo>BMW M3 E30: nació para ganar carreras</titulo>
+      <resumen>Un coche de homologación para el turismo de competición que acabó convirtiéndose en leyenda de calle.</resumen>
+      <contenido>
+        <p>BMW construyó el M3 para correr en el DTM, y se nota en cada detalle: aletines ensanchados, un motor de cuatro cilindros que gira alto y un chasis muy equilibrado.</p>
+        <p>Hoy su precio se ha disparado. Si te interesa, prioriza un ejemplar con historial documentado antes que uno muy cuidado por fuera.</p>
+      </contenido>
+      <ficha>
+        <anio>1986</anio>
+        <motor>2.3 litros, 4 cilindros</motor>
+        <potencia>200</potencia>
+        <aceleracion>6,7</aceleracion>
+        <peso>1200</peso>
+        <traccion>Trasera</traccion>
+      </ficha>
+      <etiquetas>
+        <etiqueta>BMW</etiqueta>
+        <etiqueta>Competición</etiqueta>
+        <etiqueta>Coleccionismo</etiqueta>
+      </etiquetas>
+    </entrada>
+
+    <entrada id="3">
+      <fecha>2026-10-27</fecha>
+      <categoria>Guía de compra</categoria>
+      <titulo>Peugeot 205 GTI: qué mirar antes de pagar</titulo>
+      <resumen>Ligero, nervioso y adorado por los aficionados. También es de los más imitados, así que conviene saber distinguir.</resumen>
+      <contenido>
+        <p>Comprueba que el número de bastidor y la documentación coincidan con una versión GTI de origen, porque abundan las réplicas hechas sobre modelos básicos.</p>
+        <p>Su comportamiento en curva es famoso por lo juguetón: con el eje trasero tan ligero, levantar el pie a mitad de curva ayuda a girar, pero exige respeto.</p>
+      </contenido>
+      <ficha>
+        <anio>1988</anio>
+        <motor>1.9 litros, 4 cilindros</motor>
+        <potencia>130</potencia>
+        <aceleracion>7,8</aceleracion>
+        <peso>910</peso>
+        <traccion>Delantera</traccion>
+      </ficha>
+      <etiquetas>
+        <etiqueta>Peugeot</etiqueta>
+        <etiqueta>Utilitario deportivo</etiqueta>
+        <etiqueta>Compra</etiqueta>
+      </etiquetas>
+    </entrada>
+  </entradas>
+</blog>
