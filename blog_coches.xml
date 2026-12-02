@@ -5,7 +5,7 @@
   <subtitulo>Aquí se analiza el mejor coche con el que puedes empezar dependiendo de tus intereses</subtitulo>
   <autor>Óscar de León</autor>
   <sobre>Inexperto en la vida. Todo un profesional</sobre>
-  <fondo>img/fondo.jpg</fondo>
+  <fondo>file:///home/alumno/git/blog-lnd/gc.jpg</fondo>
   <entradas>
     <entrada id="1">
       <categoria>Clásico</categoria>
