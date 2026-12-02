@@ -3,7 +3,6 @@
 
   <xsl:output method="html" encoding="UTF-8" indent="yes"/>
 
-  <!-- nombres de los meses, cada uno rellenado hasta 10 letras para poder cortarlos -->
   <xsl:variable name="meses" select="'Enero     Febrero   Marzo     Abril     Mayo      Junio     Julio     Agosto    SeptiembreOctubre   Noviembre Diciembre '"/>
 
   <xsl:template match="/blog">
