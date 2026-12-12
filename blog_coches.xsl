@@ -57,7 +57,21 @@
           table { border-collapse: collapse; width: 100%; margin: 15px 0; font-size: 14px; }
           th { background-color: #b30000; text-align: center; padding: 5px 8px; border: 1px solid #000; }
           td { padding: 5px 8px; border: 1px solid #000; text-align: center; }
-          #pie { text-align: center; color: #777; font-size: 13px; padding-top: 15px; }
+          #pie { text-align: center; color: #777; font-size: 13px; padding-top: 15px;
+          }
+          .imagen {
+          text-align: center;
+          }
+          .imagen img {
+          display: block;
+          max-width: 85%;
+          max-height: 1000px;
+          width: auto;
+          height: auto;
+          object-fit: contain;
+          margin: 15px auto;
+          border-radius: 4px;
+          }
         </style>
       </head>
       <body>
@@ -103,6 +117,16 @@
                   <td><xsl:value-of select="ficha/precio"/> €</td>
                 </tr>
               </table>
+              <p class="imagen">
+                <img>
+                  <xsl:attribute name="src">
+                    <xsl:value-of select="img"/>
+                  </xsl:attribute>
+                  <xsl:attribute name="alt">
+                    <xsl:value-of select="titulo"/>
+                  </xsl:attribute>
+                </img>
+              </p>
             </div>
           </xsl:for-each>
           <div id="pie">

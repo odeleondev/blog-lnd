@@ -4,10 +4,10 @@
   <titulo>Analizando coches</titulo>
   <subtitulo>Aquí se analiza el mejor coche con el que puedes empezar dependiendo de tus intereses</subtitulo>
   <autor>Óscar de León</autor>
-  <sobre>Inexperto en la vida. Todo un profesional</sobre>
-  <fondo>file:///home/alumno/git/blog-lnd/gc.jpg</fondo>
+  <fondo>file:///home/alumno/git/blog-lnd/imagenes/gc.jpg</fondo>
   <entradas>
     <entrada id="1">
+      <img>file:///home/alumno/git/blog-lnd/imagenes/img-1_1.png</img>
       <categoria>Clásico</categoria>
       <titulo>Mazda MX-5 NA:</titulo>
       <resumen>Con su baja potencia, su poco peso y  un precio bastante accesible. Es el clásico más recomendable para empezar.</resumen>
@@ -26,6 +26,7 @@
       </ficha>
     </entrada>
     <entrada id="2">
+      <img>file:///home/alumno/git/blog-lnd/imagenes/img-2.png</img>
       <categoria>Todoterreno</categoria>
       <titulo>Dacia Duster 4x4:</titulo>
       <resumen>Un coche fácil de manejar en ciudad y con la misma capacidad fuera de la carretera. Una de las mejores recomendaciones si tu idea no es estar siempre en superficies regulares.</resumen>
@@ -40,10 +41,11 @@
         <aceleracion>10.3</aceleracion>
         <peso>1484</peso>
         <traccion>Trasera</traccion>
-        <precio>18453</precio>
+        <precio>18500</precio>
       </ficha>
     </entrada>
     <entrada id="3">
+      <img>file:///home/alumno/git/blog-lnd/imagenes/img-3.png</img>
       <categoria>Deportivo</categoria>
       <titulo>Cupra Terramar</titulo>
       <resumen>Si tu deseo es la velocidad pero a un precio al que te puedas permitir. Este coche se volverá uno de tus favoritos.</resumen>
@@ -58,7 +60,7 @@
         <aceleracion>5.9</aceleracion>
         <peso>1750</peso>
         <traccion>Delantera</traccion>
-        <precio>39530</precio>
+        <precio>39500</precio>
       </ficha>
     </entrada>
   </entradas>
